@@ -1,8 +1,0 @@
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "task_created"}
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "task_dispatched"}
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "final_summary_detected", "session": "test-final-summary-evt", "data": {"evidence": "FINAL_SUMMARY: summary chain is now auditable"}}
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "status_changed", "from": "running", "to": "done"}
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "task_finalized", "note": "", "session": "test-final-summary-evt"}
-{"ts": "2026-03-21T19:15:32+08:00", "taskId": "test-final-summary-evt", "type": "worker_exited", "session": "test-final-summary-evt"}
-{"ts": "2026-03-21T19:15:33+08:00", "taskId": "test-final-summary-evt", "type": "phase_changed", "from": "finalizing", "to": "archived"}
-{"ts": "2026-03-21T19:15:33+08:00", "taskId": "test-final-summary-evt", "type": "task_archived"}

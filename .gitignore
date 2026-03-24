@@ -1,0 +1,15 @@
+.DS_Store
+.env
+*.log
+*.pyc
+
+__pycache__/
+repo/
+worktrees/
+
+orchestrator/logs/
+orchestrator/prompts/
+orchestrator/tasks/
+orchestrator/scripts/__pycache__/
+
+*.bak.*

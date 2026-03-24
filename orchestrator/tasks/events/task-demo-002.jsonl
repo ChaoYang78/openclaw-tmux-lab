@@ -1,6 +1,0 @@
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "status_changed", "from": "running", "to": "failed"}
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "phase_changed", "from": "executing", "to": "finalizing"}
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "task_finalized", "note": "tmux session exited unexpectedly", "session": "codex-lab-demo"}
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "worker_exited", "session": "codex-lab-demo"}
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "phase_changed", "from": "finalizing", "to": "archived"}
-{"ts": "2026-03-20T22:45:12+08:00", "taskId": "task-demo-002", "type": "task_archived"}

@@ -1,9 +1,0 @@
-{"ts": "2026-03-23T16:49:08+08:00", "taskId": "rg164908-t1", "type": "task_created"}
-{"ts": "2026-03-23T16:49:08+08:00", "taskId": "rg164908-t1", "type": "task_dispatched"}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "status_changed", "from": "running", "to": "done"}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "phase_changed", "from": "executing", "to": "finalizing"}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "final_status_detected", "session": "rg164908-s1", "data": {"evidence": ":::OPENCLAW::rg164908aa01::STATUS::DONE:::", "fingerprint": "terminal_status:6ab8fb0e491456d1", "previousFingerprint": "", "previousStatus": "", "status": "done", "matchMode": "deterministic"}}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "final_summary_detected", "session": "rg164908-s1", "data": {"evidence": ":::OPENCLAW::rg164908aa01::SUMMARY::minimal regression terminal path passed:::"}}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "task_finalized", "note": "", "session": "rg164908-s1"}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "phase_changed", "from": "finalizing", "to": "archived"}
-{"ts": "2026-03-23T16:49:09+08:00", "taskId": "rg164908-t1", "type": "task_archived"}

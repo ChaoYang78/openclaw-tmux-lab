@@ -1,9 +1,0 @@
-{"ts": "2026-03-23T17:06:20+08:00", "taskId": "rg5170620-p2", "type": "task_created"}
-{"ts": "2026-03-23T17:06:20+08:00", "taskId": "rg5170620-p2", "type": "task_dispatched"}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "status_changed", "from": "running", "to": "done"}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "phase_changed", "from": "executing", "to": "finalizing"}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "final_status_detected", "session": "rg5170620-sp2", "data": {"evidence": ":::OPENCLAW::rg5170620hh02::STATUS::DONE:::", "fingerprint": "terminal_status:8d6213b0d3385225", "previousFingerprint": "", "previousStatus": "", "status": "done", "matchMode": "deterministic"}}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "final_summary_detected", "session": "rg5170620-sp2", "data": {"evidence": ":::OPENCLAW::rg5170620hh02::SUMMARY::finalized contract precise injection passed:::"}}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "task_finalized", "note": "", "session": "rg5170620-sp2"}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "phase_changed", "from": "finalizing", "to": "archived"}
-{"ts": "2026-03-23T17:06:22+08:00", "taskId": "rg5170620-p2", "type": "task_archived"}

@@ -1,8 +1,0 @@
-{"ts": "2026-03-23T16:50:12+08:00", "taskId": "rgpe165012-p1", "type": "task_created"}
-{"ts": "2026-03-23T16:50:12+08:00", "taskId": "rgpe165012-p1", "type": "task_dispatched"}
-{"ts": "2026-03-23T16:50:12+08:00", "taskId": "rgpe165012-p1", "type": "status_changed", "from": "running", "to": "done"}
-{"ts": "2026-03-23T16:50:12+08:00", "taskId": "rgpe165012-p1", "type": "phase_changed", "from": "executing", "to": "finalizing"}
-{"ts": "2026-03-23T16:50:13+08:00", "taskId": "rgpe165012-p1", "type": "final_summary_detected", "session": "rgpe165012-s1", "data": {"evidence": ":::OPENCLAW::rgpe165012cc01::SUMMARY::pending reentry passed:::"}}
-{"ts": "2026-03-23T16:50:13+08:00", "taskId": "rgpe165012-p1", "type": "task_finalized", "note": "", "session": "rgpe165012-s1"}
-{"ts": "2026-03-23T16:50:13+08:00", "taskId": "rgpe165012-p1", "type": "phase_changed", "from": "finalizing", "to": "archived"}
-{"ts": "2026-03-23T16:50:13+08:00", "taskId": "rgpe165012-p1", "type": "task_archived"}

@@ -1,18 +1,0 @@
-[worker:demo] started task code_agent-20260321-215601-wj17
-Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/code_agent-20260321-215601-wj17.md
-Marker spec: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/code_agent-20260321-215601-wj17.env
-Model: demo-shell
-Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/code_agent-20260321-215601-wj17
-----------------------------------------------------------------------
-Ran 1 test in 0.000s
-
-OK
-:::OPENCLAW::ajsuysk6da::NEEDS_INPUT::demo worker ready:::
-
-The default interactive shell is now zsh.
-To update your account to use zsh, please run `chsh -s /bin/zsh`.
-For more details, please visit https://support.apple.com/kb/HT208050.
-bash-3.2$ echo ':::OPENCLAW::ajsuysk6da::STATUS::DONE:::'; echo ':::OPENCLAW::aj suysk6da::SUMMARY::summary trim retest passed cleanly:::'
-:::OPENCLAW::ajsuysk6da::STATUS::DONE:::
-:::OPENCLAW::ajsuysk6da::SUMMARY::summary trim retest passed cleanly:::
-bash-3.2$ 

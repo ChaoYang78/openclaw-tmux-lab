@@ -1,18 +1,0 @@
-[worker:demo] started task docs_agent-20260321-214820-acwp
-Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/docs_agent-20260321-214820-acwp.md
-Marker spec: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/docs_agent-20260321-214820-acwp.env
-Model: demo-shell
-Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/docs_agent-20260321-214820-acwp
-----------------------------------------------------------------------
-Ran 1 test in 0.000s
-
-OK
-:::OPENCLAW::cprrnabuv3::NEEDS_INPUT::demo worker ready:::
-
-The default interactive shell is now zsh.
-To update your account to use zsh, please run `chsh -s /bin/zsh`.
-For more details, please visit https://support.apple.com/kb/HT208050.
-bash-3.2$ echo ':::OPENCLAW::cprrnabuv3::STATUS::FAILED:::'; echo ':::OPENCLAW:: cprrnabuv3::SUMMARY::failed path validated and deterministic marker matched:::'
-:::OPENCLAW::cprrnabuv3::STATUS::FAILED:::
-:::OPENCLAW::cprrnabuv3::SUMMARY::failed path validated and deterministic marker matched:::
-bash-3.2$ 

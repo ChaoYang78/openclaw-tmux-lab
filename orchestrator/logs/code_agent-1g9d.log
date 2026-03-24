@@ -1,18 +1,0 @@
-[worker:demo] started task code_agent-20260321-214820-1g9d
-Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/code_agent-20260321-214820-1g9d.md
-Marker spec: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/code_agent-20260321-214820-1g9d.env
-Model: demo-shell
-Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/code_agent-20260321-214820-1g9d
-----------------------------------------------------------------------
-Ran 1 test in 0.000s
-
-OK
-:::OPENCLAW::i3d0r0j9mp::NEEDS_INPUT::demo worker ready:::
-
-The default interactive shell is now zsh.
-To update your account to use zsh, please run `chsh -s /bin/zsh`.
-For more details, please visit https://support.apple.com/kb/HT208050.
-bash-3.2$ echo ':::OPENCLAW::i3d0r0j9mp::STATUS::DONE:::'; echo ':::OPENCLAW::i3 d0r0j9mp::SUMMARY::done path validated and deterministic marker matched:::'
-:::OPENCLAW::i3d0r0j9mp::STATUS::DONE:::
-:::OPENCLAW::i3d0r0j9mp::SUMMARY::done path validated and deterministic marker matched:::
-bash-3.2$ 
