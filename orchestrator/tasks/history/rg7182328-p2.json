@@ -1,0 +1,57 @@
+{
+  "taskId": "rg7182328-p2",
+  "id": "rg7182328-p2",
+  "schemaVersion": 1,
+  "sourceInboxId": null,
+  "role": "code_agent",
+  "worker": "codex",
+  "agent": "codex",
+  "model": "codex/gpt-5.4",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/rg7182328-p2",
+  "branch": "feat/rg7182328-p2",
+  "tmuxSession": "rg7182328-sp2",
+  "status": "done",
+  "phase": "archived",
+  "createdAt": "2026-03-23T18:23:29+08:00",
+  "startedAt": null,
+  "updatedAt": "2026-03-23T18:23:31+08:00",
+  "completedAt": "2026-03-23T18:23:31+08:00",
+  "exitCode": 0,
+  "summary": "task_finalized dedupe passed",
+  "needsInput": "",
+  "interactionRound": 0,
+  "finalizeState": "archived",
+  "finalizeRequestedAt": "2026-03-23T18:23:29+08:00",
+  "finalizedAt": "2026-03-23T18:23:31+08:00",
+  "error": "",
+  "taskDescription": "finalized duplicate task_finalized suppression regression",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/rg7182328-p2.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/rg7182328-sp2.log",
+  "markerNonce": "rg7182328jj02",
+  "markersFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/rg7182328-p2.env",
+  "markers": {
+    "statusDone": ":::OPENCLAW::rg7182328jj02::STATUS::DONE:::",
+    "statusFailed": ":::OPENCLAW::rg7182328jj02::STATUS::FAILED:::",
+    "summaryPrefix": ":::OPENCLAW::rg7182328jj02::SUMMARY::",
+    "needsInputPrefix": ":::OPENCLAW::rg7182328jj02::NEEDS_INPUT::"
+  },
+  "consumedEvidence": {
+    "needs_input": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null,
+      "round": 0
+    },
+    "terminal_status": {
+      "fingerprint": "terminal_status:7d26f3308c97836e",
+      "status": "done",
+      "seenAt": "2026-03-23T18:23:29+08:00"
+    },
+    "summary": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null
+    }
+  }
+}

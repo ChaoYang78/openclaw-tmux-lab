@@ -1,0 +1,18 @@
+{
+  "id": "docs_agent-20260319-194250-it3e",
+  "agent": "claude",
+  "model": "claude-opus-4-5",
+  "tmuxSession": "docs_agent-it3e",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/docs_agent-20260319-194250-it3e",
+  "branch": "feat/docs_agent-20260319-194250-it3e",
+  "status": "done",
+  "taskDescription": "Smoke orchestrator inbox test: inspect repo briefly, do not modify files, then print FINAL_STATUS: done with a one-line summary.",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/docs_agent-20260319-194250-it3e.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/docs_agent-it3e.log",
+  "createdAt": 1773920570122,
+  "updatedAt": 1773921026342,
+  "startedAt": 1773920570161,
+  "sourceInboxId": "inbox-smoke-001",
+  "completedAt": 1773921026342
+}

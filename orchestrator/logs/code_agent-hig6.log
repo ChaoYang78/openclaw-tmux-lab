@@ -1,0 +1,18 @@
+[worker:demo] started task code_agent-20260321-215747-hig6
+Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/code_agent-20260321-215747-hig6.md
+Marker spec: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/code_agent-20260321-215747-hig6.env
+Model: demo-shell
+Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/code_agent-20260321-215747-hig6
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+:::OPENCLAW::pystaf945b::NEEDS_INPUT::demo worker ready:::
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+bash-3.2$ echo ':::OPENCLAW::pystaf945b::STATUS::DONE:::'; echo ':::OPENCLAW::py staf945b::SUMMARY::summary trim retest v2 passed cleanly:::'
+:::OPENCLAW::pystaf945b::STATUS::DONE:::
+:::OPENCLAW::pystaf945b::SUMMARY::summary trim retest v2 passed cleanly:::
+bash-3.2$ 

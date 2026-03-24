@@ -1,0 +1,10 @@
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "task_created"}
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "task_dispatched"}
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "status_changed", "from": "queued", "to": "running"}
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "phase_changed", "from": "dispatching", "to": "booting"}
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "session_started", "session": "code_agent-dbmx"}
+{"ts": "2026-03-22T14:13:17+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "phase_changed", "from": "booting", "to": "executing"}
+{"ts": "2026-03-22T14:13:24+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "status_changed", "from": "running", "to": "needs_input"}
+{"ts": "2026-03-22T14:13:24+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "phase_changed", "from": "executing", "to": "waiting_input"}
+{"ts": "2026-03-22T14:13:24+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "needs_input_detected", "session": "code_agent-dbmx", "data": {"evidence": ":::OPENCLAW::m978d30jg5::NEEDS_INPUT::demo worker ready"}}
+{"ts": "2026-03-23T16:49:09+08:00", "taskId": "code_agent-20260322-141317-dbmx", "type": "needs_input_detected", "session": "code_agent-dbmx", "data": {"evidence": ":::OPENCLAW::m978d30jg5::NEEDS_INPUT::demo worker ready", "payload": "demo worker ready", "fingerprint": "needs_input:c3a748e217a0e6a9", "previousFingerprint": "", "previousPayload": "", "round": 1}}

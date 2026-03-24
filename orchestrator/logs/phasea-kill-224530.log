@@ -1,0 +1,14 @@
+[worker:demo] started task phasea-kill-20260320-224530
+Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/phasea-kill-20260320-224530.md
+Model: demo-shell
+Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/phasea-kill-20260320-224530
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+NEEDS_INPUT: demo worker ready
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+bash-3.2$ 

@@ -1,0 +1,8 @@
+{"ts": "2026-03-21T18:45:20+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "task_created"}
+{"ts": "2026-03-21T18:45:20+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "task_dispatched"}
+{"ts": "2026-03-21T18:45:20+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "status_changed", "from": "queued", "to": "running"}
+{"ts": "2026-03-21T18:45:20+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "phase_changed", "from": "dispatching", "to": "booting"}
+{"ts": "2026-03-21T18:45:20+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "session_started", "session": "code_agent-rruu"}
+{"ts": "2026-03-21T22:09:38+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "status_changed", "from": "running", "to": "cancelled"}
+{"ts": "2026-03-21T22:09:38+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "phase_changed", "from": "booting", "to": "finalizing"}
+{"ts": "2026-03-21T22:09:38+08:00", "taskId": "code_agent-20260321-184519-rruu", "type": "stale_task_cleared", "note": "baseline cleanup"}

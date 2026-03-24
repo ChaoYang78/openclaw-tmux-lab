@@ -1,0 +1,9 @@
+{"ts": "2026-03-23T17:03:35+08:00", "taskId": "rgi170335-inj1", "type": "task_created"}
+{"ts": "2026-03-23T17:03:35+08:00", "taskId": "rgi170335-inj1", "type": "task_dispatched"}
+{"ts": "2026-03-23T17:03:37+08:00", "taskId": "rgi170335-inj1", "type": "status_changed", "from": "running", "to": "done"}
+{"ts": "2026-03-23T17:03:37+08:00", "taskId": "rgi170335-inj1", "type": "phase_changed", "from": "executing", "to": "finalizing"}
+{"ts": "2026-03-23T17:03:38+08:00", "taskId": "rgi170335-inj1", "type": "final_status_detected", "session": "rgi170335-sinj1", "data": {"evidence": ":::OPENCLAW::rgi170335ff01::STATUS::DONE:::", "fingerprint": "terminal_status:0de44643a123403a", "previousFingerprint": "", "previousStatus": "", "status": "done", "matchMode": "deterministic"}}
+{"ts": "2026-03-23T17:03:38+08:00", "taskId": "rgi170335-inj1", "type": "final_summary_detected", "session": "rgi170335-sinj1", "data": {"evidence": ":::OPENCLAW::rgi170335ff01::SUMMARY::interruption recovery passed:::"}}
+{"ts": "2026-03-23T17:03:38+08:00", "taskId": "rgi170335-inj1", "type": "task_finalized", "note": "", "session": "rgi170335-sinj1"}
+{"ts": "2026-03-23T17:03:38+08:00", "taskId": "rgi170335-inj1", "type": "phase_changed", "from": "finalizing", "to": "archived"}
+{"ts": "2026-03-23T17:03:38+08:00", "taskId": "rgi170335-inj1", "type": "task_archived"}

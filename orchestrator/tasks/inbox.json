@@ -1,0 +1,13 @@
+[
+  {
+    "id": "inbox-smoke-001",
+    "role": "docs_agent",
+    "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+    "taskDescription": "Smoke orchestrator inbox test: inspect repo briefly, do not modify files, then print FINAL_STATUS: done with a one-line summary.",
+    "preferredWorker": "claude",
+    "status": "dispatched",
+    "createdAt": 1773920536900,
+    "dispatchedTaskId": "docs_agent-20260319-194250-it3e",
+    "dispatchedAt": 1773920570190
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "task-v1-demo",
+  "agent": "demo",
+  "model": "demo-shell",
+  "tmuxSession": "demo-v1",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/v1-demo",
+  "branch": "feat/v1-demo",
+  "status": "done",
+  "taskDescription": "Demo protocol validation",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/task-v1-demo.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/demo-v1.log",
+  "createdAt": 1773918729234,
+  "updatedAt": 1773918733058,
+  "startedAt": 1773918729273,
+  "completedAt": 1773918733058
+}

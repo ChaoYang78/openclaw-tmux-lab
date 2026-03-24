@@ -1,0 +1,11 @@
+{"ts": "2026-03-23T17:51:10+08:00", "taskId": "rg6175110-p2", "type": "task_created"}
+{"ts": "2026-03-23T17:51:10+08:00", "taskId": "rg6175110-p2", "type": "task_dispatched"}
+{"ts": "2026-03-23T17:51:10+08:00", "taskId": "rg6175110-p2", "type": "status_changed", "from": "running", "to": "done"}
+{"ts": "2026-03-23T17:51:10+08:00", "taskId": "rg6175110-p2", "type": "phase_changed", "from": "executing", "to": "finalizing"}
+{"ts": "2026-03-23T17:51:11+08:00", "taskId": "rg6175110-p2", "type": "final_status_detected", "session": "rg6175110-sp2", "data": {"evidence": ":::OPENCLAW::rg6175110ii02::STATUS::DONE:::", "fingerprint": "terminal_status:5bd06485649a02b1", "previousFingerprint": "", "previousStatus": "", "status": "done", "matchMode": "deterministic"}}
+{"ts": "2026-03-23T17:51:11+08:00", "taskId": "rg6175110-p2", "type": "final_summary_detected", "session": "rg6175110-sp2", "data": {"evidence": ":::OPENCLAW::rg6175110ii02::SUMMARY::precise finalized injection passed:::"}}
+{"ts": "2026-03-23T17:51:11+08:00", "taskId": "rg6175110-p2", "type": "task_finalized", "note": "", "session": "rg6175110-sp2"}
+{"ts": "2026-03-23T17:51:12+08:00", "taskId": "rg6175110-p2", "type": "final_summary_detected", "session": "rg6175110-sp2", "data": {"evidence": ":::OPENCLAW::rg6175110ii02::SUMMARY::precise finalized injection passed:::"}}
+{"ts": "2026-03-23T17:51:12+08:00", "taskId": "rg6175110-p2", "type": "task_finalized", "note": "", "session": "rg6175110-sp2"}
+{"ts": "2026-03-23T17:51:12+08:00", "taskId": "rg6175110-p2", "type": "phase_changed", "from": "finalizing", "to": "archived"}
+{"ts": "2026-03-23T17:51:12+08:00", "taskId": "rg6175110-p2", "type": "task_archived"}

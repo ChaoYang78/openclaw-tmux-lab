@@ -1,0 +1,12 @@
+{"ts": "2026-03-23T16:58:39+08:00", "taskId": "rg2165838-nt1", "type": "task_created"}
+{"ts": "2026-03-23T16:58:39+08:00", "taskId": "rg2165838-nt1", "type": "task_dispatched"}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "status_changed", "from": "running", "to": "needs_input"}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "phase_changed", "from": "executing", "to": "waiting_input"}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "needs_input_detected", "session": "rg2165838-snt1", "data": {"evidence": ":::OPENCLAW::rg2165838dd02::NEEDS_INPUT::please confirm output format", "payload": "please confirm output format", "fingerprint": "needs_input:e98ebaf43932e7ce", "previousFingerprint": "", "previousPayload": "", "round": 1}}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "status_changed", "from": "needs_input", "to": "done"}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "phase_changed", "from": "waiting_input", "to": "finalizing"}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "final_status_detected", "session": "rg2165838-snt1", "data": {"evidence": ":::OPENCLAW::rg2165838dd02::STATUS::DONE:::", "fingerprint": "terminal_status:c0d9d27cd88da6f3", "previousFingerprint": "", "previousStatus": "", "status": "done", "matchMode": "deterministic"}}
+{"ts": "2026-03-23T16:58:40+08:00", "taskId": "rg2165838-nt1", "type": "final_summary_detected", "session": "rg2165838-snt1", "data": {"evidence": ":::OPENCLAW::rg2165838dd02::SUMMARY::needs_input resolved and terminal path passed:::"}}
+{"ts": "2026-03-23T16:58:41+08:00", "taskId": "rg2165838-nt1", "type": "task_finalized", "note": "", "session": "rg2165838-snt1"}
+{"ts": "2026-03-23T16:58:41+08:00", "taskId": "rg2165838-nt1", "type": "phase_changed", "from": "finalizing", "to": "archived"}
+{"ts": "2026-03-23T16:58:41+08:00", "taskId": "rg2165838-nt1", "type": "task_archived"}

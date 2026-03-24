@@ -1,0 +1,13 @@
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "task_created"}
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "task_dispatched"}
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "status_changed", "from": "queued", "to": "running"}
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "phase_changed", "from": "dispatching", "to": "booting"}
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "session_started", "session": "code_agent-hig6"}
+{"ts": "2026-03-21T21:57:47+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "phase_changed", "from": "booting", "to": "executing"}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "status_changed", "from": "running", "to": "done"}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "phase_changed", "from": "executing", "to": "finalizing"}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "final_status_detected", "session": "code_agent-hig6", "data": {"evidence": ":::OPENCLAW::pystaf945b::STATUS::DONE:::", "matchMode": "deterministic"}}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "final_summary_detected", "session": "code_agent-hig6", "data": {"evidence": ":::OPENCLAW::pystaf945b::SUMMARY::summary trim retest v2 passed cleanly:::"}}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "task_finalized", "note": "", "session": "code_agent-hig6"}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "phase_changed", "from": "finalizing", "to": "archived"}
+{"ts": "2026-03-21T21:58:14+08:00", "taskId": "code_agent-20260321-215747-hig6", "type": "task_archived"}

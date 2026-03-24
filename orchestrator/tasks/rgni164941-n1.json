@@ -1,0 +1,57 @@
+{
+  "taskId": "rgni164941-n1",
+  "id": "rgni164941-n1",
+  "schemaVersion": 1,
+  "sourceInboxId": null,
+  "role": "code_agent",
+  "worker": "codex",
+  "agent": "codex",
+  "model": "codex/gpt-5.4",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/rgni164941-n1",
+  "branch": "feat/rgni164941-n1",
+  "tmuxSession": "rgni164941-s1",
+  "status": "needs_input",
+  "phase": "waiting_input",
+  "createdAt": "2026-03-23T16:49:41+08:00",
+  "startedAt": null,
+  "updatedAt": "2026-03-23T18:23:30+08:00",
+  "completedAt": null,
+  "exitCode": null,
+  "summary": null,
+  "needsInput": "please also confirm target region",
+  "interactionRound": 2,
+  "finalizeState": null,
+  "finalizeRequestedAt": null,
+  "finalizedAt": null,
+  "error": null,
+  "taskDescription": "needs_input multi-round regression",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/rgni164941-n1.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/rgni164941-s1.log",
+  "markerNonce": "rgni164941bb01",
+  "markersFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/rgni164941-n1.env",
+  "markers": {
+    "statusDone": ":::OPENCLAW::rgni164941bb01::STATUS::DONE:::",
+    "statusFailed": ":::OPENCLAW::rgni164941bb01::STATUS::FAILED:::",
+    "summaryPrefix": ":::OPENCLAW::rgni164941bb01::SUMMARY::",
+    "needsInputPrefix": ":::OPENCLAW::rgni164941bb01::NEEDS_INPUT::"
+  },
+  "consumedEvidence": {
+    "needs_input": {
+      "fingerprint": "needs_input:9aef94fc353fae56",
+      "payload": "please also confirm target region",
+      "seenAt": "2026-03-23T16:49:42+08:00",
+      "round": 2
+    },
+    "terminal_status": {
+      "fingerprint": null,
+      "status": null,
+      "seenAt": null
+    },
+    "summary": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null
+    }
+  }
+}

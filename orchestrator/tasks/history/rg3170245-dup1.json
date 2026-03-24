@@ -1,0 +1,57 @@
+{
+  "taskId": "rg3170245-dup1",
+  "id": "rg3170245-dup1",
+  "schemaVersion": 1,
+  "sourceInboxId": null,
+  "role": "code_agent",
+  "worker": "codex",
+  "agent": "codex",
+  "model": "codex/gpt-5.4",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/rg3170245-dup1",
+  "branch": "feat/rg3170245-dup1",
+  "tmuxSession": "rg3170245-sdup1",
+  "status": "done",
+  "phase": "archived",
+  "createdAt": "2026-03-23T17:02:45+08:00",
+  "startedAt": null,
+  "updatedAt": "2026-03-23T17:02:46+08:00",
+  "completedAt": "2026-03-23T17:02:46+08:00",
+  "exitCode": 0,
+  "summary": "duplicate pressure path passed",
+  "needsInput": "",
+  "interactionRound": 0,
+  "finalizeState": "archived",
+  "finalizeRequestedAt": "2026-03-23T17:02:46+08:00",
+  "finalizedAt": "2026-03-23T17:02:46+08:00",
+  "error": "",
+  "taskDescription": "terminal duplicate reconcile pressure regression",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/rg3170245-dup1.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/rg3170245-sdup1.log",
+  "markerNonce": "rg3170245ee01",
+  "markersFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/rg3170245-dup1.env",
+  "markers": {
+    "statusDone": ":::OPENCLAW::rg3170245ee01::STATUS::DONE:::",
+    "statusFailed": ":::OPENCLAW::rg3170245ee01::STATUS::FAILED:::",
+    "summaryPrefix": ":::OPENCLAW::rg3170245ee01::SUMMARY::",
+    "needsInputPrefix": ":::OPENCLAW::rg3170245ee01::NEEDS_INPUT::"
+  },
+  "consumedEvidence": {
+    "needs_input": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null,
+      "round": 0
+    },
+    "terminal_status": {
+      "fingerprint": "terminal_status:2257879def7b0f6e",
+      "status": "done",
+      "seenAt": "2026-03-23T17:02:46+08:00"
+    },
+    "summary": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null
+    }
+  }
+}

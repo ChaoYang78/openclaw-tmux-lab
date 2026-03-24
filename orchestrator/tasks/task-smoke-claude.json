@@ -1,0 +1,17 @@
+{
+  "id": "task-smoke-claude",
+  "agent": "claude",
+  "model": "claude-opus-4-5",
+  "tmuxSession": "smoke-claude",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/smoke-claude",
+  "branch": "feat/smoke-claude",
+  "status": "done",
+  "taskDescription": "Smoke test only: inspect repo briefly, then print exactly FINAL_STATUS: done and a one-line summary. Do not modify files.",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/task-smoke-claude.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/smoke-claude.log",
+  "createdAt": 1773919258848,
+  "updatedAt": 1773919941226,
+  "startedAt": 1773919258946,
+  "completedAt": 1773919941226
+}

@@ -1,0 +1,17 @@
+{
+  "id": "docs_agent-20260319-194217-lkbr",
+  "agent": "claude",
+  "model": "claude-opus-4-5",
+  "tmuxSession": "docs_agent-lkbr",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/docs_agent-20260319-194217-lkbr",
+  "branch": "feat/docs_agent-20260319-194217-lkbr",
+  "status": "done",
+  "taskDescription": "Smoke orchestrator inbox test: inspect repo briefly, do not modify files, then print FINAL_STATUS: done with a one-line summary.",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/docs_agent-20260319-194217-lkbr.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/docs_agent-lkbr.log",
+  "createdAt": 1773920537924,
+  "updatedAt": 1773920569824,
+  "startedAt": 1773920537964,
+  "completedAt": 1773920569824
+}

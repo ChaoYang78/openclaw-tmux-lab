@@ -1,0 +1,20 @@
+[worker:demo-multiround] started task b0-multiround-20260322-142437-7hyf
+Prompt file: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/b0-multiround-20260322-142437-7hyf.md
+Marker spec: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/b0-multiround-20260322-142437-7hyf.env
+Model: demo-shell
+Working dir: /Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/b0-multiround-20260322-142437-7hyf
+[demo] phase=setup
+:::OPENCLAW::ajs4ukhi73::NEEDS_INPUT::round-1: provide first clarification:::
+[demo] interaction-round=1 emitted
+:::OPENCLAW::ajs4ukhi73::NEEDS_INPUT::round-2: provide second clarification:::
+[demo] interaction-round=2 emitted
+:::OPENCLAW::ajs4ukhi73::NEEDS_INPUT::round-3: provide third clarification:::
+[demo] interaction-round=3 emitted
+:::OPENCLAW::ajs4ukhi73::STATUS::DONE:::
+:::OPENCLAW::ajs4ukhi73::SUMMARY::three interaction rounds emitted and worker closed cleanly:::
+[worker:demo-multiround] exit code: 0
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+bash-3.2$ 

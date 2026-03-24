@@ -1,0 +1,57 @@
+{
+  "taskId": "rg164908-t2",
+  "id": "rg164908-t2",
+  "schemaVersion": 1,
+  "sourceInboxId": null,
+  "role": "code_agent",
+  "worker": "codex",
+  "agent": "codex",
+  "model": "codex/gpt-5.4",
+  "repoPath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/repo",
+  "worktreePath": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/worktrees/rg164908-t2",
+  "branch": "feat/rg164908-t2",
+  "tmuxSession": "rg164908-s2",
+  "status": "done",
+  "phase": "archived",
+  "createdAt": "2026-03-23T16:49:10+08:00",
+  "startedAt": null,
+  "updatedAt": "2026-03-23T16:49:10+08:00",
+  "completedAt": "2026-03-23T16:49:10+08:00",
+  "exitCode": 0,
+  "summary": "tail convergence passed",
+  "needsInput": "",
+  "interactionRound": 0,
+  "finalizeState": "archived",
+  "finalizeRequestedAt": null,
+  "finalizedAt": "2026-03-23T16:49:10+08:00",
+  "error": "",
+  "taskDescription": "minimal regression finalize tail convergence",
+  "promptFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/prompts/rg164908-t2.md",
+  "logFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/logs/rg164908-s2.log",
+  "markerNonce": "rg164908aa02",
+  "markersFile": "/Users/ShiXin/Documents/Workspace/develop/openclaw-tmux-lab/orchestrator/tasks/markers/rg164908-t2.env",
+  "markers": {
+    "statusDone": ":::OPENCLAW::rg164908aa02::STATUS::DONE:::",
+    "statusFailed": ":::OPENCLAW::rg164908aa02::STATUS::FAILED:::",
+    "summaryPrefix": ":::OPENCLAW::rg164908aa02::SUMMARY::",
+    "needsInputPrefix": ":::OPENCLAW::rg164908aa02::NEEDS_INPUT::"
+  },
+  "consumedEvidence": {
+    "needs_input": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null,
+      "round": 0
+    },
+    "terminal_status": {
+      "fingerprint": "terminal_status:849bf57a48dab278",
+      "status": "done",
+      "seenAt": null
+    },
+    "summary": {
+      "fingerprint": null,
+      "payload": null,
+      "seenAt": null
+    }
+  }
+}

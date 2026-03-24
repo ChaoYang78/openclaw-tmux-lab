@@ -1,0 +1,13 @@
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "task_created"}
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "task_dispatched"}
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "status_changed", "from": "queued", "to": "running"}
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "phase_changed", "from": "dispatching", "to": "booting"}
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "session_started", "session": "code_agent-wj17"}
+{"ts": "2026-03-21T21:56:01+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "phase_changed", "from": "booting", "to": "executing"}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "status_changed", "from": "running", "to": "done"}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "phase_changed", "from": "executing", "to": "finalizing"}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "final_status_detected", "session": "code_agent-wj17", "data": {"evidence": ":::OPENCLAW::ajsuysk6da::STATUS::DONE:::", "matchMode": "deterministic"}}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "final_summary_detected", "session": "code_agent-wj17", "data": {"evidence": ":::OPENCLAW::ajsuysk6da::SUMMARY::summary trim retest passed cleanly::::"}}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "task_finalized", "note": "", "session": "code_agent-wj17"}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "phase_changed", "from": "finalizing", "to": "archived"}
+{"ts": "2026-03-21T21:56:09+08:00", "taskId": "code_agent-20260321-215601-wj17", "type": "task_archived"}
