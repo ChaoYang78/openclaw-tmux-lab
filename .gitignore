@@ -13,3 +13,5 @@ orchestrator/tasks/
 orchestrator/scripts/__pycache__/
 
 *.bak.*
+
+openclaw-tmux-lab/
